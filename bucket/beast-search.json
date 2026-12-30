@@ -1,12 +1,12 @@
 {
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "Zero-key, single-binary Rust web search, stealth TLS fetch, crawl, and MCP server (bs).",
   "homepage": "https://github.com/priaansh-gupta/beast-search",
   "license": "AGPL-3.0-only",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/priaansh-gupta/beast-search/releases/download/v0.5.0/bs-x86_64-pc-windows-msvc.zip",
-      "hash": "f1f0efcd039c2467b9c76d4172eb9ed4e009dc34f6194a756a724215c036f5cc"
+      "url": "https://github.com/priaansh-gupta/beast-search/releases/download/v0.5.1/bs-x86_64-pc-windows-msvc.zip",
+      "hash": "8afe0e33cdc06ebc9a0a02b18019cf8ae791aff097b1faba2291247db5988553"
     }
   },
   "bin": "bs.exe",
